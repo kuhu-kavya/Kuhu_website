@@ -1121,3 +1121,42 @@ body {
     margin-top: 40px;
   }
 }
+
+/* ---------- Star cursor (mouse/trackpad only; see StarCursor.jsx) ---------- */
+
+/* Hide the normal pointer once the star is on. Text boxes keep their text caret. */
+.has-star-cursor,
+.has-star-cursor * {
+  cursor: none !important;
+}
+
+.star-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  width: 28px;
+  height: 28px;
+  margin: -14px 0 0 -14px; /* centre the star on the pointer */
+  color: var(--pink);
+  pointer-events: none;
+  /* Shows black on pink areas (like the cards) and pink on black. */
+  mix-blend-mode: difference;
+  transition: opacity 0.2s ease, scale 0.2s ease;
+}
+
+.star-cursor svg,
+.star-trail svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* The tiny stars left behind as the mouse moves. */
+.star-trail {
+  position: fixed;
+  z-index: 999;
+  color: var(--pink);
+  pointer-events: none;
+  mix-blend-mode: difference;
+}
