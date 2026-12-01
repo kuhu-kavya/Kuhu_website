@@ -149,9 +149,6 @@ body {
   justify-content: center;
   z-index: 2;
   pointer-events: none;
-  /* The illustration has a black background: "lighten" lets the black
-     parts show what's behind them, so only the pink lines cover things. */
-  mix-blend-mode: lighten;
 }
 
 .hero__face {
@@ -1159,4 +1156,37 @@ body {
   color: var(--pink);
   pointer-events: none;
   mix-blend-mode: difference;
+}
+
+/* ---------- Galaxy sky behind the homepage (see Galaxy.jsx) ---------- */
+
+.galaxy {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Homepage content sits above the sky. */
+.home {
+  position: relative;
+  z-index: 1;
+}
+
+/* Soft pink / purple / indigo nebula glows, mostly at the edges. */
+.galaxy__nebula {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 45% 38% at 0% 0%, rgba(110, 45, 160, 0.32), transparent 70%),
+    radial-gradient(ellipse 38% 45% at 100% 28%, rgba(245, 189, 230, 0.13), transparent 70%),
+    radial-gradient(ellipse 55% 40% at 12% 100%, rgba(55, 30, 135, 0.38), transparent 70%),
+    radial-gradient(ellipse 36% 34% at 92% 100%, rgba(185, 70, 165, 0.2), transparent 70%);
+}
+
+.galaxy__stars {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
 }

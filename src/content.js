@@ -13,7 +13,10 @@ export const content = {
 
   // The illustration in public/images/. To swap it, replace that file
   // (keep the same name) or change the name here.
-  face: 'kuhu-face.png',
+  // This is a cut-out of kuhu-face.png: only the space around the drawing is
+  // see-through, so the galaxy shows around her but not inside her. If you make a
+  // new illustration, ask for a new cut-out (or save one with a transparent background).
+  face: 'kuhu-face-cutout.png',
   faceAlt: 'Pink illustration of Kuhu’s face',
 
   // The pink cards at the top of every page.

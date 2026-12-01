@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef } from 'react'
 import Contact from './components/Contact.jsx'
+import Galaxy from './components/Galaxy.jsx'
 import Hero from './components/Hero.jsx'
 import Projects from './components/Projects.jsx'
 import ProjectPage from './components/ProjectPage.jsx'
@@ -41,8 +42,9 @@ export default function App() {
 
   return (
     <>
+      <Galaxy />
       <TopBar overlay />
-      <main>
+      <main className="home">
         <Hero />
         <Projects />
         <Contact />
